@@ -15,7 +15,7 @@ Dev builds of the track 2 generator (v4.0.0-*) can be found [here](https://githu
 --use=https://github.com/Azure/autorest.go/releases/download/v4.0.0-20200506.2/autorest-go-4.0.0-20200506.2.tgz
 ```
 
-Prerelease and release builds are published on https://www.npmjs.com/package/@autorest/go.
+Preview and GA builds are also published on https://www.npmjs.com/package/@autorest/go.
 
 ```
 --use=@autorest/go@4.0.0-preview.5
