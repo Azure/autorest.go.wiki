@@ -15,9 +15,9 @@ Dev builds of the track 2 generator (v4.0.0-*) can be found [here](https://githu
 --use=https://github.com/Azure/autorest.go/releases/download/v4.0.0-20200506.2/autorest-go-4.0.0-20200506.2.tgz
 ```
 
-Below shows the full command for generating a track 2 client
+Below shows an example command for generating a track 2 data-plane client:
 ```
-autorest --use=. <path to readme> --tag=<tag> --file-prefix="zz_generated_" --modelerfour.lenient-model-deduplication --license-header=MICROSOFT_MIT_NO_VERSION --output-folder=<output folder path> --credential-scope="<data-plane credential scope>" --module="<module name, should start with az<module name here>>" --openapi-type="data-plane"
+autorest --use=@autorest/go-4.0.0-preview.11 <path to readme> --tag=<tag> --file-prefix="zz_generated_" --modelerfour.lenient-model-deduplication --license-header=MICROSOFT_MIT_NO_VERSION --output-folder=<output folder path> --credential-scope=<data-plane credential scope> --module=<module name> --openapi-type="data-plane"
 ```
 
 Preview and GA builds are also published on https://www.npmjs.com/package/@autorest/go.
