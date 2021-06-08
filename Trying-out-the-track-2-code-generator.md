@@ -24,3 +24,5 @@ autorest --use=@autorest/go@4.0.0-preview.21 --input-file="<path to swagger>" --
 The `--file-prefix` switch is an optional switch to add a prefix to all generated files.  This is useful when the complete package contains a mix of hand-written and generated code files.
 
 The `--module` switch contains the module identity written in your go.mod file.  Omit the switch to skip generating a go.mod file.
+
+Note that when generating exported clients, only `AADToken` authentication is supported via [securityDefinitions](https://github.com/Azure/autorest/blob/main/docs/generate/authentication.md) at this time.
